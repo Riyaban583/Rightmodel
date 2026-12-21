@@ -4,7 +4,7 @@ RightModel is a free, no-login web app that helps engineering leads and technica
 
 ## Live Demo
 
-- **Deployed URL:** `https://<your-vercel-app>.vercel.app` *(replace after deploying to Vercel)*
+- **Deployed URL:** https://rightmodel.vercel.app
 - **Demo Video:** `https://<your-loom-or-youtube-link>` *(record a 60–90s walkthrough before submitting)*
 - **Screenshots:** *(add 3+ screenshots in `public/screenshots/` and link them here before submitting)*
   1. `Landing & Plain-English Intake` — `public/screenshots/01-intake.png`
